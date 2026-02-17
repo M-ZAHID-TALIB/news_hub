@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "292546632121",
+    "project_id": "news-reader-app-1c398",
+    "storage_bucket": "news-reader-app-1c398.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:292546632121:android:8df7f29dff5f6ecc617e68",
+        "android_client_info": {
+          "package_name": "com.example.news_reader_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUecvj_qGaeHQWzl94GWlRN6QA-dtq6ww"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "624216046049",
+    "project_id": "ai-pos-201df",
+    "storage_bucket": "ai-pos-201df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624216046049:android:7019280be4c84f153f7aa0",
+        "android_client_info": {
+          "package_name": "com.example.news_reader_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQdoP25gWg-o2hUOIAq3aypMvzPs_xJhY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

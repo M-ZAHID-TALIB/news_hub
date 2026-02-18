@@ -11,7 +11,9 @@ This project implements a premium News Reader application with integrated Fireba
 - [x] Implemented **Category-based News Filtering** (business, entertainment, etc.).
 - [x] Built **Persistent Bookmarking** using Cloud Firestore.
 - [x] Designed **Article Cards** with image caching and formatted timestamps.
-- [x] Configured **App Routing** and Theme.
+- [x] Implemented **Profile Section** with user info and settings.
+- [x] Added **Dark Mode support** with a toggle in App Preferences.
+- [x] Configured **App Routing** and Dynamic Theming.
 
 ## Project Structure
 - `lib/controllers/`: Logic for Auth, News, and Bookmarks.

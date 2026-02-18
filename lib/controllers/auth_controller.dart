@@ -14,13 +14,15 @@ class AuthController extends GetxController {
     _user = Rx<User?>(auth.currentUser);
     _user.bindStream(auth.userChanges());
     ever(_user, _initialScreen);
+    // Force initial check
+    _initialScreen(auth.currentUser);
   }
 
   void _initialScreen(User? user) {
     if (user == null) {
       Get.offAllNamed('/login');
     } else {
-      Get.offAllNamed('/home');
+      Get.offAllNamed('/navigation');
     }
   }
 
